@@ -30,6 +30,32 @@ Responsibility for all research decisions and for the final text remains with th
 
 ## Entries
 
+### 2026-11-01: Interim report check against the data and plainer language
+
+- Category: Text review / Data
+- Tool / model: Claude (claude-sonnet-5-5)
+- Main prompt: "Double check the full interim report against the todo-list and what we have in the repositories, update the to-do list"
+- How the output was used or changed: Claude recomputed the report's figures from the processed data and pilot files, listed mismatches (appendix wording, a file reference that does not exist, the date line, the AI log being out of date).
+- Verification: counts, margins, exclusion reasons, the pilot run metadata, the prompt hash and the error-table totals were recomputed from `data/processed/` and `outputs/`; the ethics email was compared with the quoted text.
+- Decision informed: list of remaining steps before submission.
+
+### 2026-10-30: Interim report review (Codex)
+
+- Category: Text review
+- Tool / model: Codex
+- Main prompt: "Cross-check the interim guidelines, and revise grammar."
+- How the output was used or changed: source and numerical checks, qualification of the pilot labels (the original error labels are provisional, not error rates). The author reviewed the changes and kept responsibility for the text.
+- Verification: figures and claims were compared with the processed data, the pilot files and the cited sources.
+
+### 2026-10-30: Interim report review, references and appendices
+
+- Category: Structuring / planning / Research
+- Tool / model: Claude
+- Main prompt: "Interim report review, reference checking and appendix validation: build the pending list in priority order."
+- How the output was used or changed: Claude cross-checked the structure and the appendices, and prepared the repository files (README, ethics note, `models/README.md`, `.env.example`, pinned requirements, journal). The author pastes the ethics email evidence and commits the repository files.
+- Verification: the 16 references were checked against the ACL Anthology, Crossref and arXiv; one title was corrected (Kasner and Dušek 2024) and the open TabFact reference was resolved.
+- Decision informed: report structure (introduction, literature review, data and methods with the pilot, plan), Harvard reference list, appendices A-E.
+
 ### 2026-10-28: Pilot run, validation of 20 matches, EDA and extra-time filter fix
 
 - Category: Code / Evaluation

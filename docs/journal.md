@@ -18,7 +18,7 @@ Template:
 ### Plan
 - Mon 26 - Tue 27: validation against RTE Sport; prompt v1 versioned; EDA notebook and figures.
 - Wed 28: pilot run (10 reports). Thu 29 - Fri 30: pilot error table; interim report drafted.
-- Sat 31: assembly, appendices, references. Sun 1 Nov: proofread, PDF, zip, submit to the supervisor by 13:00.
+- Sat 31: assembly, appendices, references. Sun 1 Nov: proofread, PDF, zip, submit to the supervisor by email.
 
 ### Done
 - Validation of 20 matches against RTE Sport (26 Oct): score, date and winner agree in 20/20; top scorer agrees in the 10 pilot matches.
