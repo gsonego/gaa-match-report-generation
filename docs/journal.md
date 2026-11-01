@@ -29,6 +29,7 @@ Template:
 - Pilot error table (`outputs/pilot_error_table.xlsx`): 146 claims in the 9 in-scope reports; 129 supported, 4 errors (2 invented names, 1 wrong count, 1 wrong stage), 1 misleading, 12 beyond the data (10 true, 2 unverified). Score, winner and margin were right in all 9 reports.
 - Interim report drafted: introduction, literature review (16 sources, Harvard list), data and methods, plan for the remaining work, appendices.
 - Repository documentation refreshed (README, `docs/ethics.md`, `models/README.md`, `.env.example`, pinned `requirements.txt`).
+- Interim report (PDF), journal and repository link emailed to the supervisor on Sun 1 Nov 2026.
 
 ### Problems / decisions
 - The pilot sample was kept as run; the extra-time match (Armagh v Kerry, 2024) is out of scope in the error table.
